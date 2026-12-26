@@ -1,0 +1,6 @@
+{
+  "name": "ตรวจถนน",
+  "description": "ระบบตรวจสอบถนนชำรุด ถ่ายภาพพร้อมพิกัด GPS อัตโนมัติ แดชบอร์ดสถานะซ่อมแซม ติดตามเคส คิวอาโค้ดเข้าสู่แอพ และจัดเก็บข้อมูลลง Google Sheets",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

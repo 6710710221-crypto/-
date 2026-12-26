@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ตรวจถนน</string>
+    <string name="app_subtitle">ระบบตรวจสอบและแจ้งซ่อมถนนชำรุด</string>
+    <string name="nav_dashboard">แดชบอร์ด</string>
+    <string name="nav_cases">รายการเคส</string>
+    <string name="nav_report">แจ้งซ่อม</string>
+    <string name="nav_qr_sheets">QR &amp; ชีต</string>
+    <string name="default_app_qr_url">https://ais-pre-mea2nfhc2satgqyu3rsym2-52049385657.asia-northeast1.run.app</string>
+</resources>
